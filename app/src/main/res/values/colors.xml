@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Arrière-plans -->
+    <color name="background_gray">#1E1E1E</color>       <!-- Fond principal de l'application -->
+    <color name="panel_gray">#898989</color>            <!-- Fond du panneau d'affichage (champ texte) -->
+    <color name="button_dark">#333333</color>           <!-- Boutons numériques -->
+    <color name="button_light">#444444</color>          <!-- Boutons opérateurs -->
+
+    <!-- Couleurs spéciales pour certains boutons -->
+    <color name="button_clear_green">#4CAF50</color>     <!-- Vert pour le bouton "C" -->
+    <color name="button_operation_blue">#2196F3</color>  <!-- Bleu pour les opérateurs (+, -, etc.) -->
+
+    <!-- Couleurs du texte -->
+    <color name="text_white">#FFFFFF</color>             <!-- Texte blanc -->
+    <color name="text_gray_light">#DDDDDD</color>        <!-- Texte gris clair -->
+
+    <!-- Couleurs utilisées dans le thème principal -->
+    <color name="gray_dark">#1E1E1E</color>              <!-- Utilisé pour colorPrimary et le fond -->
+    <color name="gray">#2C2C2C</color>                   <!-- Variante de gris (colorPrimaryVariant) -->
+    <color name="gray_light">#444444</color>             <!-- Gris clair pour colorSecondary -->
+
+    <!-- Couleurs prédéfinies Android (pour compatibilité) -->
+    <color name="white">#FFFFFF</color>                  <!-- Blanc -->
+    <color name="black">#000000</color>                  <!-- Noir -->
+</resources>
